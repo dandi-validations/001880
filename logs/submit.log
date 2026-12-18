@@ -1,0 +1,418 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-18T13:08:51+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-18T13:08:51+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001880 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001880 --output ./derivatives bash './code/run.sh' '.' '001880' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001880/draft/dandiset.yaml?versionId=wFoeC1MPnBKqPWkeQ6v0lS2YJPhLeILv'"...
+2026-12-18T13:08:51+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001880 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221103_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221102_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231222_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231215_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231219_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221105_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221109_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221206_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221207_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221208_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221210_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221214_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221216_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230119_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221106_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230127_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230302_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230303_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230327_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230307_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230328_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230329_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230330_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230826_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230829_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230831_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230830_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230827_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231105_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231109_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220804_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231127_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231129_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220808_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220809_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220811_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220817_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220826_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220824_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001880/sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230203_behavior+ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 42)
+Registered 42 of 42 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001880 (--missing-file-content=stream, -J 8) ===
+2026-12-18 13:08:59,706 [    INFO] Validating 42 files
+2026-12-18 13:09:13,000 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:13,664 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:13,904 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:14,397 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:09:14,805 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:14,975 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:15,148 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:16,506 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:17,054 [    INFO] [1/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220804_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:17,061 [    INFO] [2/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220824_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:17,140 [    INFO] [3/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220808_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:17,495 [    INFO] [4/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220809_behavior+ecephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:09:18,158 [    INFO] [5/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220811_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:18,603 [    INFO] [6/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220817_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:18,615 [    INFO] [7/42] sub-iuvE15-camkiiCre-cagDIOchr2-1/sub-iuvE15-camkiiCre-cagDIOchr2-1_ses-iuvE15-camkiiCre-cagDIOchr2-1-220826_behavior+ecephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:10:04,474 [    INFO] [8/42] sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230829_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:05,186 [    INFO] [9/42] sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231219_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:05,374 [    INFO] [10/42] sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230826_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:05,796 [    INFO] [11/42] sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231215_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:06,409 [    INFO] [12/42] sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230827_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:06,602 [    INFO] [13/42] sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231222_behavior+ecephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:10:07,526 [    INFO] [14/42] sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230830_behavior+ecephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:10:10,222 [    INFO] [15/42] sub-E14-tbr2Cre-Ai32-1/sub-E14-tbr2Cre-Ai32-1_ses-E14-tbr2Cre-Ai32-1-231218_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:11,809 [    INFO] [16/42] sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221214_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:11,829 [    INFO] [17/42] sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221216_behavior+ecephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:10:15,323 [    INFO] [18/42] sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221208_behavior+ecephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:10:16,552 [    INFO] [19/42] sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221207_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:16,555 [    INFO] [20/42] sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221210_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:16,653 [    INFO] [21/42] sub-iuvE14-cagCre-ef1aDIOchr2-3/sub-iuvE14-cagCre-ef1aDIOchr2-3_ses-iuvE14-cagCre-ef1aDIOchr2-3-221206_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:17,897 [    INFO] [22/42] sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230125_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:28,669 [    INFO] [23/42] sub-iuvE14-cagCre-ef1aDIOchr2-7/sub-iuvE14-cagCre-ef1aDIOchr2-7_ses-iuvE14-cagCre-ef1aDIOchr2-7-230831_behavior+ecephys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for TimestampVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for DurationVectorData than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for MeaningsTable than the existing definition from table.yaml. Defaulting to the existing specification from table.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/catalog.py:101: UserWarning: ndx-events.extensions defines a different specification for EventsTable than the existing definition from nwb.event.yaml. Defaulting to the existing specification from nwb.event.yaml, but compatibility issues may be present. Please update the extension version if possible.
+  self.register_spec(spec, source_file)
+2026-12-18 13:10:36,799 [    INFO] [24/42] sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230119_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:36,834 [    INFO] [25/42] sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230127_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:37,488 [    INFO] [26/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230330_behavior+ecephys.nwb: 5 issues
+2026-12-18 13:10:39,520 [    INFO] [27/42] sub-iuvE14-cagCre-ef1aDIOchr2-5/sub-iuvE14-cagCre-ef1aDIOchr2-5_ses-iuvE14-cagCre-ef1aDIOchr2-5-230203_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:10:47,127 [    INFO] [28/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230303_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:47,640 [    INFO] [29/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230329_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:47,706 [    INFO] [30/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230327_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:10:48,083 [    INFO] [31/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230307_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:03,865 [    INFO] [32/42] sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231129_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:11:04,142 [    INFO] [33/42] sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231127_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:11:07,688 [    INFO] [34/42] sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231105_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:11:09,023 [    INFO] [35/42] sub-iuvE14-cagCre-ef1aDIOchr2-8/sub-iuvE14-cagCre-ef1aDIOchr2-8_ses-iuvE14-cagCre-ef1aDIOchr2-8-231109_behavior+ecephys.nwb: 3 issues
+2026-12-18 13:11:13,816 [    INFO] [36/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230302_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:14,422 [    INFO] [37/42] sub-iuvE14-cagCre-ef1aDIOchr2-6/sub-iuvE14-cagCre-ef1aDIOchr2-6_ses-iuvE14-cagCre-ef1aDIOchr2-6-230328_behavior+ecephys.nwb: 5 issues
+2026-12-18 13:11:15,054 [    INFO] [38/42] sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221109_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:15,063 [    INFO] [39/42] sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221105_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:15,161 [    INFO] [40/42] sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221102_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:15,669 [    INFO] [41/42] sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221106_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:16,438 [    INFO] [42/42] sub-iuvE14-cagCre-ef1aDIOchr2-2/sub-iuvE14-cagCre-ef1aDIOchr2-2_ses-iuvE14-cagCre-ef1aDIOchr2-2-221103_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:11:17,773 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 198
+By severity:
+  WARNING: 156
+  INFO: 42
+By validator:
+  nwbinspector: 156
+  dandi: 42
+By standard:
+  N/A: 156
+  DANDI-LAYOUT: 42
+2026-12-18 13:11:17,774 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.08.57Z-4004.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-18 13:11:18,604 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.11.18Z-15027.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001880/001880/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001880/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-18T13:11:21+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001880 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001880 --output ./derivatives bash './code/run.sh' '.' '001880' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001880/draft/dandiset.yaml?versionId=wFoeC1MPnBKqPWkeQ6v0lS2YJPhLeILv'
+Log files location: ./logs/duct_
+Wall Clock Time: 150.336 sec
+Memory Peak Usage (RSS): 3.5 GB
+Memory Average Usage (RSS): 2.7 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 77.7 GB
+Memory Peak Percentage: 20.00%
+Memory Average Percentage: 15.32%
+CPU Peak Usage: 484.70%
+Average CPU Usage: 319.30%
+
